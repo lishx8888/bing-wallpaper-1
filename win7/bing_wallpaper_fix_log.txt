@@ -1,0 +1,373 @@
+[2025-11-11 09:00:40] Starting to download today's Bing wallpaper
+[2025-11-11 09:00:43] Successfully downloaded wallpaper: Bing_20251111.jpg - 条顿堡森林的伊克斯坦岩石层，德国 (? Michael Sroka/Getty Images)
+[2025-11-11 09:00:43] Setting wallpaper: C:\Users\Administrator\Pictures\BingWallpapers\Bing_20251111.jpg
+[2025-11-11 09:00:44] Wallpaper successfully set: C:\Users\Administrator\Pictures\BingWallpapers\Bing_20251111.jpg
+[2025-11-11 09:00:44] Script completed successfully
+[2025-11-11 09:53:17] Today's wallpaper already exists, setting directly: Bing_20251111.jpg
+[2025-11-11 09:53:17] Setting wallpaper: C:\Users\Administrator\Pictures\BingWallpapers\Bing_20251111.jpg
+[2025-11-11 09:53:18] Wallpaper successfully set: C:\Users\Administrator\Pictures\BingWallpapers\Bing_20251111.jpg
+[2025-11-11 09:53:18] Script completed successfully
+[2025-11-11 09:56:30] Today's wallpaper already exists, setting directly: Bing_20251111.jpg
+[2025-11-11 09:56:30] Setting wallpaper: C:\Users\Administrator\Pictures\BingWallpapers\Bing_20251111.jpg
+[2025-11-11 09:56:31] Wallpaper successfully set: C:\Users\Administrator\Pictures\BingWallpapers\Bing_20251111.jpg
+[2025-11-11 09:56:31] Script completed successfully
+[2025-11-11 11:14:38] Today's wallpaper already exists, setting directly: Bing_20251111.jpg
+[2025-11-11 11:14:38] Setting wallpaper: C:\Users\Administrator\Pictures\BingWallpapers\Bing_20251111.jpg
+[2025-11-11 11:14:39] Wallpaper successfully set: C:\Users\Administrator\Pictures\BingWallpapers\Bing_20251111.jpg
+[2025-11-11 11:14:39] Script completed successfully
+[2025-11-11 11:16:27] Starting to download today's Bing wallpaper
+[2025-11-11 11:16:31] Successfully downloaded wallpaper: Bing_20251111.jpg - 条顿堡森林的伊克斯坦岩石层，德国 (? Michael Sroka/Getty Images)
+[2025-11-11 11:16:31] Setting wallpaper: C:\Users\Administrator\Pictures\BingWallpapers\Bing_20251111.jpg
+[2025-11-11 11:16:32] Wallpaper successfully set: C:\Users\Administrator\Pictures\BingWallpapers\Bing_20251111.jpg
+[2025-11-11 11:16:32] Script completed successfully
+[2025-11-11 11:19:50] Today's wallpaper already exists, setting directly: Bing_20251111.jpg
+[2025-11-11 11:19:50] Setting wallpaper: C:\Users\Administrator\Pictures\BingWallpapers\Bing_20251111.jpg
+[2025-11-11 11:20:00] Wallpaper successfully set: C:\Users\Administrator\Pictures\BingWallpapers\Bing_20251111.jpg
+[2025-11-11 11:20:00] Script completed successfully
+[2025-11-11 11:22:37] Starting to download today's Bing wallpaper
+[2025-11-11 11:22:40] Successfully downloaded wallpaper: Bing_20251111.jpg - 条顿堡森林的伊克斯坦岩石层，德国 (? Michael Sroka/Getty Images)
+[2025-11-11 11:22:40] Setting wallpaper: C:\Users\Administrator\Pictures\BingWallpapers\Bing_20251111.jpg
+[2025-11-11 11:22:44] Today's wallpaper already exists, setting directly: Bing_20251111.jpg
+[2025-11-11 11:22:44] Setting wallpaper: C:\Users\Administrator\Pictures\BingWallpapers\Bing_20251111.jpg
+[2025-11-11 11:24:56] Wallpaper successfully set: C:\Users\Administrator\Pictures\BingWallpapers\Bing_20251111.jpg
+[2025-11-11 11:24:56] Script completed successfully
+[2025-11-11 11:26:22] Today's wallpaper already exists, setting directly: Bing_20251111.jpg
+[2025-11-11 11:26:22] Setting wallpaper: C:\Users\Administrator\Pictures\BingWallpapers\Bing_20251111.jpg
+[2025-11-11 11:26:38] Wallpaper successfully set: C:\Users\Administrator\Pictures\BingWallpapers\Bing_20251111.jpg
+[2025-11-11 11:26:38] Script completed successfully
+[2025-11-11 11:27:23] Today's wallpaper already exists, setting directly: Bing_20251111.jpg
+[2025-11-11 11:27:23] Setting wallpaper: C:\Users\Administrator\Pictures\BingWallpapers\Bing_20251111.jpg
+[2025-11-11 11:27:29] Wallpaper successfully set: C:\Users\Administrator\Pictures\BingWallpapers\Bing_20251111.jpg
+[2025-11-11 11:27:29] Script completed successfully
+[2025-11-11 11:28:53] Today's wallpaper already exists, setting directly: Bing_20251111.jpg
+[2025-11-11 11:28:53] Setting wallpaper: C:\Users\Administrator\Pictures\BingWallpapers\Bing_20251111.jpg
+[2025-11-11 11:28:54] Wallpaper successfully set: C:\Users\Administrator\Pictures\BingWallpapers\Bing_20251111.jpg
+[2025-11-11 11:28:54] Script completed successfully
+[2025-11-11 11:34:23] Today's wallpaper already exists, setting directly: Bing_20251111.jpg
+[2025-11-11 11:34:23] Setting wallpaper: C:\Users\Administrator\Pictures\BingWallpapers\Bing_20251111.jpg
+[2025-11-11 11:34:24] Wallpaper successfully set: C:\Users\Administrator\Pictures\BingWallpapers\Bing_20251111.jpg
+[2025-11-11 11:34:24] Script completed successfully
+[2025-11-11 11:57:07] Created wallpaper save directory: C:\Users\Administrator\Pictures\BingWallpapers
+[2025-11-11 11:57:07] Starting to download today's Bing wallpaper
+[2025-11-11 11:57:10] Successfully downloaded wallpaper: Bing_20251111.jpg - 条顿堡森林的伊克斯坦岩石层，德国 (? Michael Sroka/Getty Images)
+[2025-11-11 11:57:10] Setting wallpaper: C:\Users\Administrator\Pictures\BingWallpapers\Bing_20251111.jpg
+[2025-11-11 11:57:12] Wallpaper successfully set: C:\Users\Administrator\Pictures\BingWallpapers\Bing_20251111.jpg
+[2025-11-11 11:57:12] Script completed successfully
+[2025-11-11 14:07:27] Starting to download today's Bing wallpaper
+[2025-11-11 14:07:30] Successfully downloaded wallpaper: Bing_20251111.jpg - 条顿堡森林的伊克斯坦岩石层，德国 (? Michael Sroka/Getty Images)
+[2025-11-11 14:07:30] Setting wallpaper: D:\TD\Pictures\BingWallpapers\Bing_20251111.jpg
+[2025-11-11 14:07:31] Wallpaper successfully set: D:\TD\Pictures\BingWallpapers\Bing_20251111.jpg
+[2025-11-11 14:07:31] Script completed successfully
+[2025-11-11 14:10:55] Starting to download today's Bing wallpaper
+[2025-11-11 14:10:58] Successfully downloaded wallpaper: Bing_20251111.jpg - 条顿堡森林的伊克斯坦岩石层，德国 (? Michael Sroka/Getty Images)
+[2025-11-11 14:10:58] Setting wallpaper: D:\TD\Pictures\BingWallpapers\Bing_20251111.jpg
+[2025-11-11 14:11:00] Wallpaper successfully set: D:\TD\Pictures\BingWallpapers\Bing_20251111.jpg
+[2025-11-11 14:11:00] Script completed successfully
+[2025-11-11 14:40:09] Starting to download today's Bing wallpaper
+[2025-11-11 14:40:12] Successfully downloaded wallpaper: Bing_20251111.jpg - 条顿堡森林的伊克斯坦岩石层，德国 (? Michael Sroka/Getty Images)
+[2025-11-11 14:40:12] Setting wallpaper: D:\TD\Pictures\BingWallpapers\Bing_20251111.jpg
+[2025-11-11 14:40:13] Wallpaper successfully set: D:\TD\Pictures\BingWallpapers\Bing_20251111.jpg
+[2025-11-11 14:40:13] Script completed successfully
+[2025-11-11 14:41:31] Today's wallpaper already exists, setting directly: Bing_20251111.jpg
+[2025-11-11 14:41:31] Setting wallpaper: D:\TD\Pictures\BingWallpapers\Bing_20251111.jpg
+[2025-11-11 14:41:33] Wallpaper successfully set: D:\TD\Pictures\BingWallpapers\Bing_20251111.jpg
+[2025-11-11 14:41:33] Script completed successfully
+[2025-11-13 14:40:09] Starting to download today's Bing wallpaper
+[2025-11-13 14:40:11] Successfully downloaded wallpaper: Bing_20251113.jpg - 夜晚的箭袋树与银河，基特曼斯胡普，纳米比亚 (? Wim van den Heever/naturepl.com)
+[2025-11-13 14:40:11] Setting wallpaper: D:\TD\Pictures\BingWallpapers\Bing_20251113.jpg
+[2025-11-13 14:40:13] Wallpaper successfully set: D:\TD\Pictures\BingWallpapers\Bing_20251113.jpg
+[2025-11-13 14:40:13] Script completed successfully
+[2025-11-14 08:45:35] Starting to download today's Bing wallpaper
+[2025-11-14 08:45:45] Error: Failed to download Bing wallpaper: 基础连接已经关闭: 发送时发生错误。
+[2025-11-14 08:46:30] Starting to download today's Bing wallpaper
+[2025-11-14 08:46:40] Error: Failed to download Bing wallpaper: 基础连接已经关闭: 发送时发生错误。
+[2025-11-14 08:47:27] Starting to download today's Bing wallpaper
+[2025-11-14 08:47:29] Successfully downloaded wallpaper: Bing_20251114.jpg - 海牛妈妈和幼崽，水晶河，佛罗里达州，美国 (? Gregory Sweeney/Getty Images)
+[2025-11-14 08:47:29] Setting wallpaper: D:\TD\Pictures\BingWallpapers\Bing_20251114.jpg
+[2025-11-14 08:47:30] Wallpaper successfully set: D:\TD\Pictures\BingWallpapers\Bing_20251114.jpg
+[2025-11-14 08:47:30] Script completed successfully
+[2025-11-15 08:42:07] Starting to download today's Bing wallpaper
+[2025-11-15 08:42:11] Successfully downloaded wallpaper: Bing_20251115.jpg - 秋天的伊吕波坂，日光市，栃木县，日本 (? oneinchpunch/Shutterstock)
+[2025-11-15 08:42:11] Setting wallpaper: D:\TD\Pictures\BingWallpapers\Bing_20251115.jpg
+[2025-11-15 08:42:12] Wallpaper successfully set: D:\TD\Pictures\BingWallpapers\Bing_20251115.jpg
+[2025-11-15 08:42:12] Script completed successfully
+[2025-11-16 09:20:50] Starting to download today's Bing wallpaper
+[2025-11-16 09:20:53] Successfully downloaded wallpaper: Bing_20251116.jpg - 里昂的一条穿廊，法国 (? TPopova/Getty Images) 法国
+[2025-11-16 09:20:53] Setting wallpaper: D:\TD\Pictures\BingWallpapers\Bing_20251116.jpg
+[2025-11-16 09:20:55] Wallpaper successfully set: D:\TD\Pictures\BingWallpapers\Bing_20251116.jpg
+[2025-11-16 09:20:55] Script completed successfully
+[2025-11-17 08:47:51] Starting to download today's Bing wallpaper
+[2025-11-17 08:47:54] Successfully downloaded wallpaper: Bing_20251117.jpg - 谢南多厄国家公园的秋色，弗吉尼亚州，美国 (? Michael Ver Sprill/Getty Images)
+[2025-11-17 08:47:54] Setting wallpaper: D:\TD\Pictures\BingWallpapers\Bing_20251117.jpg
+[2025-11-17 08:47:56] Wallpaper successfully set: D:\TD\Pictures\BingWallpapers\Bing_20251117.jpg
+[2025-11-17 08:47:56] Script completed successfully
+[2025-11-18 08:41:31] Starting to download today's Bing wallpaper
+[2025-11-18 08:41:32] Successfully downloaded wallpaper: Bing_20251118.jpg - 雄性棕胁秋沙鸭，俄勒冈州，美国 (? Eric Vogt/TANDEM Stills + Motion)
+[2025-11-18 08:41:32] Setting wallpaper: D:\TD\Pictures\BingWallpapers\Bing_20251118.jpg
+[2025-11-18 08:41:34] Wallpaper successfully set: D:\TD\Pictures\BingWallpapers\Bing_20251118.jpg
+[2025-11-18 08:41:34] Script completed successfully
+[2025-11-19 08:20:46] Starting to download today's Bing wallpaper
+[2025-11-19 08:20:49] Successfully downloaded wallpaper: Bing_20251119.jpg - 匈牙利国会大厦，布达佩斯，匈牙利 (? Alexander Spatari/Getty Images)
+[2025-11-19 08:20:49] Setting wallpaper: D:\TD\Pictures\BingWallpapers\Bing_20251119.jpg
+[2025-11-19 08:20:50] Wallpaper successfully set: D:\TD\Pictures\BingWallpapers\Bing_20251119.jpg
+[2025-11-19 08:20:50] Script completed successfully
+[2025-11-20 08:23:03] Starting to download today's Bing wallpaper
+[2025-11-20 08:23:05] Successfully downloaded wallpaper: Bing_20251120.jpg - 查帕达迪亚曼蒂纳国家公园，巴伊亚州，巴西 (? Marcio Dufranc/Getty Images)
+[2025-11-20 08:23:05] Setting wallpaper: D:\TD\Pictures\BingWallpapers\Bing_20251120.jpg
+[2025-11-20 08:23:07] Wallpaper successfully set: D:\TD\Pictures\BingWallpapers\Bing_20251120.jpg
+[2025-11-20 08:23:07] Script completed successfully
+[2025-11-20 20:49:39] Today's wallpaper already exists, setting directly: Bing_20251120.jpg
+[2025-11-20 20:49:39] Setting wallpaper: D:\TD\Pictures\BingWallpapers\Bing_20251120.jpg
+[2025-11-20 20:49:40] Wallpaper successfully set: D:\TD\Pictures\BingWallpapers\Bing_20251120.jpg
+[2025-11-20 20:49:40] Script completed successfully
+[2025-11-20 21:24:21] Today's wallpaper already exists, setting directly: Bing_20251120.jpg
+[2025-11-20 21:24:21] Setting wallpaper: D:\TD\Pictures\BingWallpapers\Bing_20251120.jpg
+[2025-11-20 21:24:22] Wallpaper successfully set: D:\TD\Pictures\BingWallpapers\Bing_20251120.jpg
+[2025-11-20 21:24:22] Script completed successfully
+[2025-11-20 21:35:48] Today's wallpaper already exists, setting directly: Bing_20251120.jpg
+[2025-11-20 21:35:48] Setting wallpaper: D:\TD\Pictures\BingWallpapers\Bing_20251120.jpg
+[2025-11-20 21:35:50] Wallpaper successfully set: D:\TD\Pictures\BingWallpapers\Bing_20251120.jpg
+[2025-11-20 21:35:50] Script completed successfully
+[2025-11-20 21:46:22] Today's wallpaper already exists, setting directly: Bing_20251120.jpg
+[2025-11-20 21:46:22] Setting wallpaper: D:\TD\Pictures\BingWallpapers\Bing_20251120.jpg
+[2025-11-20 21:46:23] Wallpaper successfully set: D:\TD\Pictures\BingWallpapers\Bing_20251120.jpg
+[2025-11-20 21:46:23] Script completed successfully
+[2025-11-21 08:45:00] Starting to download today's Bing wallpaper
+[2025-11-21 08:45:05] Successfully downloaded wallpaper: Bing_20251121.jpg - 罗伯特·摩西州立公园的港海豹, 长岛, 纽约, 美国 (? Vicki Jauron, Babylon and Beyond Photography/Getty Images)
+[2025-11-21 08:45:05] Setting wallpaper: D:\TD\Pictures\BingWallpapers\Bing_20251121.jpg
+[2025-11-21 08:45:06] Wallpaper successfully set: D:\TD\Pictures\BingWallpapers\Bing_20251121.jpg
+[2025-11-21 08:45:06] Script completed successfully
+[2025-11-21 11:27:07] Today's wallpaper already exists, setting directly: Bing_20251121.jpg
+[2025-11-21 11:27:07] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251121.jpg
+[2025-11-21 11:27:09] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251121.jpg
+[2025-11-21 11:27:09] Script completed successfully
+[2025-11-21 11:27:57] Starting to download today's Bing wallpaper
+[2025-11-21 11:28:00] Successfully downloaded wallpaper: Bing_20251121.jpg - 罗伯特·摩西州立公园的港海豹, 长岛, 纽约, 美国 (? Vicki Jauron, Babylon and Beyond Photography/Getty Images)
+[2025-11-21 11:28:00] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251121.jpg
+[2025-11-21 11:28:02] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251121.jpg
+[2025-11-21 11:28:02] Script completed successfully
+[2025-11-21 12:01:27] Today's wallpaper already exists, setting directly: Bing_20251121.jpg
+[2025-11-21 12:01:27] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251121.jpg
+[2025-11-21 12:01:28] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251121.jpg
+[2025-11-21 12:01:28] Script completed successfully
+[2025-11-21 20:39:03] Today's wallpaper already exists, setting directly: Bing_20251121.jpg
+[2025-11-21 20:39:03] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251121.jpg
+[2025-11-21 20:39:05] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251121.jpg
+[2025-11-21 20:39:05] Script completed successfully
+[2025-11-22 04:42:07] Waiting for Bing wallpaper update, current time: 11/22/2025 04:42:07, target time: 11/22/2025 08:00:00
+[2025-11-22 04:42:07] Starting to download today's Bing wallpaper
+[2025-11-22 04:42:10] Successfully downloaded wallpaper: Bing_20251122.jpg - 罗伯特·摩西州立公园的港海豹, 长岛, 纽约, 美国 (? Vicki Jauron, Babylon and Beyond Photography/Getty Images)
+[2025-11-22 04:42:10] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251122.jpg
+[2025-11-22 04:42:11] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251122.jpg
+[2025-11-22 04:42:11] Script completed successfully
+[2025-11-21 20:45:09] Today's wallpaper already exists, setting directly: Bing_20251121.jpg
+[2025-11-21 20:45:09] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251121.jpg
+[2025-11-21 20:45:10] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251121.jpg
+[2025-11-21 20:45:10] Script completed successfully
+[2025-11-22 08:23:52] Starting to download today's Bing wallpaper
+[2025-11-22 08:23:54] Successfully downloaded wallpaper: Bing_20251122.jpg - 乐山大佛, 四川, 中国 (? www.anotherdayattheoffice.org/Getty Images)
+[2025-11-22 08:23:54] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251122.jpg
+[2025-11-22 08:23:55] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251122.jpg
+[2025-11-22 08:23:55] Script completed successfully
+[2025-11-23 10:22:40] Starting to download today's Bing wallpaper
+[2025-11-23 10:22:42] Successfully downloaded wallpaper: Bing_20251123.jpg - 马达加斯加菊石化石 (? ThomasLENNE/Shutterstock)
+[2025-11-23 10:22:42] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251123.jpg
+[2025-11-23 10:22:44] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251123.jpg
+[2025-11-23 10:22:44] Script completed successfully
+[2025-11-24 08:28:39] Starting to download today's Bing wallpaper
+[2025-11-24 08:28:42] Successfully downloaded wallpaper: Bing_20251124.jpg - 瓜廖尔堡, ?中央邦, 印度 (? ImagesofIndia/Shutterstock)
+[2025-11-24 08:28:42] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251124.jpg
+[2025-11-24 08:28:44] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251124.jpg
+[2025-11-24 08:28:44] Script completed successfully
+[2025-11-25 08:47:10] Starting to download today's Bing wallpaper
+[2025-11-25 08:47:13] Successfully downloaded wallpaper: Bing_20251125.jpg - 罗马的特雷维喷泉, 意大利 (? Nico De Pasquale Photography/Getty Images)
+[2025-11-25 08:47:13] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251125.jpg
+[2025-11-25 08:47:15] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251125.jpg
+[2025-11-25 08:47:15] Script completed successfully
+[2025-11-26 08:34:45] Starting to download today's Bing wallpaper
+[2025-11-26 08:34:47] Successfully downloaded wallpaper: Bing_20251126.jpg - 特拉蒙塔纳山脉的橄榄园, 马略卡岛, 巴利阿里群岛, 西班牙 (? cinoby/Getty Images)
+[2025-11-26 08:34:47] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251126.jpg
+[2025-11-26 08:34:49] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251126.jpg
+[2025-11-26 08:34:49] Script completed successfully
+[2025-11-26 08:48:50] Today's wallpaper already exists, setting directly: Bing_20251126.jpg
+[2025-11-26 08:48:50] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251126.jpg
+[2025-11-26 08:48:52] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251126.jpg
+[2025-11-26 08:48:52] Script completed successfully
+[2025-11-27 09:02:43] Starting to download today's Bing wallpaper
+[2025-11-27 09:02:51] Successfully downloaded wallpaper: Bing_20251127.jpg - 伊斯特本码头, 东萨塞克斯郡, 英格兰 (? Tolga_TEZCAN/Getty Images)
+[2025-11-27 09:02:51] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251127.jpg
+[2025-11-27 09:02:52] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251127.jpg
+[2025-11-27 09:02:52] Script completed successfully
+[2025-11-28 09:01:21] Starting to download today's Bing wallpaper
+[2025-11-28 09:01:24] Successfully downloaded wallpaper: Bing_20251128.jpg - 瓦尔·布兰德特, 布雷西亚, 伦巴第大区, 意大利 (? ClickAlps/Alamy)
+[2025-11-28 09:01:24] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251128.jpg
+[2025-11-28 09:01:25] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251128.jpg
+[2025-11-28 09:01:25] Script completed successfully
+[2025-11-29 16:28:35] Starting to download today's Bing wallpaper
+[2025-11-29 16:28:37] Successfully downloaded wallpaper: Bing_20251129.jpg - 荷兰梵高国家森林公园的马鹿雄鹿, 荷兰 (? CreativeNature_nl/Getty Images)
+[2025-11-29 16:28:37] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251129.jpg
+[2025-11-29 16:28:39] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251129.jpg
+[2025-11-29 16:28:39] Script completed successfully
+[2025-11-30 10:29:29] Starting to download today's Bing wallpaper
+[2025-11-30 10:29:35] Successfully downloaded wallpaper: Bing_20251130.jpg - 莱比锡圣诞集市, 德国 (? Krzysztof Baranowski/Getty Images)
+[2025-11-30 10:29:35] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251130.jpg
+[2025-11-30 10:29:36] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251130.jpg
+[2025-11-30 10:29:36] Script completed successfully
+[2025-12-01 08:36:36] Starting to download today's Bing wallpaper
+[2025-12-01 08:36:42] Successfully downloaded wallpaper: Bing_20251201.jpg - 冰山上天然形成的拱门, 南极洲 (? Gabrielle/Adobe Stock)
+[2025-12-01 08:36:42] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251201.jpg
+[2025-12-01 08:36:43] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251201.jpg
+[2025-12-01 08:36:43] Script completed successfully
+[2025-12-02 08:32:19] Starting to download today's Bing wallpaper
+[2025-12-02 08:32:21] Successfully downloaded wallpaper: Bing_20251202.jpg - 柳树湖与布莱克本山, 兰格尔－圣伊利亚斯国家公园暨保护区, 阿拉斯加州, 美国 (? Patrick J. Endres/Getty Images)
+[2025-12-02 08:32:21] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 08:32:23] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 08:32:23] Script completed successfully
+[2025-12-02 08:40:20] Today's wallpaper already exists, setting directly: Bing_20251202.jpg
+[2025-12-02 08:40:20] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 08:40:21] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 08:40:21] Script completed successfully
+[2025-12-02 08:51:57] Today's wallpaper already exists, setting directly: Bing_20251202.jpg
+[2025-12-02 08:51:57] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 08:51:58] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 08:51:58] Script completed successfully
+[2025-12-02 09:01:25] Today's wallpaper already exists, setting directly: Bing_20251202.jpg
+[2025-12-02 09:01:25] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 09:01:26] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 09:01:26] Script completed successfully
+[2025-12-02 09:03:14] Today's wallpaper already exists, setting directly: Bing_20251202.jpg
+[2025-12-02 09:03:14] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 09:03:15] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 09:03:15] Script completed successfully
+[2025-12-02 09:16:04] Today's wallpaper already exists, setting directly: Bing_20251202.jpg
+[2025-12-02 09:16:04] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 09:16:05] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 09:16:05] Script completed successfully
+[2025-12-02 09:17:33] Today's wallpaper already exists, setting directly: Bing_20251202.jpg
+[2025-12-02 09:17:33] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 09:17:34] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 09:17:34] Script completed successfully
+[2025-12-02 09:19:29] Today's wallpaper already exists, setting directly: Bing_20251202.jpg
+[2025-12-02 09:19:29] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 09:19:30] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 09:19:30] Script completed successfully
+[2025-12-02 09:53:27] Today's wallpaper already exists, setting directly: Bing_20251202.jpg
+[2025-12-02 09:53:27] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 09:53:28] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 09:53:28] Script completed successfully
+[2025-12-02 09:59:40] Today's wallpaper already exists, setting directly: Bing_20251202.jpg
+[2025-12-02 09:59:40] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 09:59:41] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 09:59:41] Script completed successfully
+[2025-12-02 10:02:28] Today's wallpaper already exists, setting directly: Bing_20251202.jpg
+[2025-12-02 10:02:28] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 10:02:29] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 10:02:29] Script completed successfully
+[2025-12-02 10:11:20] Today's wallpaper already exists, setting directly: Bing_20251202.jpg
+[2025-12-02 10:11:20] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 10:11:21] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 10:11:21] Script completed successfully
+[2025-12-02 10:17:04] Today's wallpaper already exists, setting directly: Bing_20251202.jpg
+[2025-12-02 10:17:04] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 10:17:05] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 10:17:05] Script completed successfully
+[2025-12-02 10:18:13] Today's wallpaper already exists, setting directly: Bing_20251202.jpg
+[2025-12-02 10:18:13] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 10:18:14] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 10:18:14] Script completed successfully
+[2025-12-02 10:25:40] Today's wallpaper already exists, setting directly: Bing_20251202.jpg
+[2025-12-02 10:25:40] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 10:25:41] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 10:25:41] Script completed successfully
+[2025-12-02 10:26:51] Today's wallpaper already exists, setting directly: Bing_20251202.jpg
+[2025-12-02 10:26:51] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 10:26:53] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 10:26:53] Script completed successfully
+[2025-12-02 10:32:25] Today's wallpaper already exists, setting directly: Bing_20251202.jpg
+[2025-12-02 10:32:25] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 10:32:26] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 10:32:26] Script completed successfully
+[2025-12-02 10:33:41] Today's wallpaper already exists, setting directly: Bing_20251202.jpg
+[2025-12-02 10:33:41] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 10:33:42] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 10:33:42] Script completed successfully
+[2025-12-02 10:38:15] Today's wallpaper already exists, setting directly: Bing_20251202.jpg
+[2025-12-02 10:38:15] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 10:38:16] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 10:38:16] Script completed successfully
+[2025-12-02 11:04:59] Today's wallpaper already exists, setting directly: Bing_20251202.jpg
+[2025-12-02 11:04:59] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 11:05:01] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251202.jpg
+[2025-12-02 11:05:01] Script completed successfully
+[2025-12-03 09:02:32] Starting to download today's Bing wallpaper
+[2025-12-03 09:03:00] Successfully downloaded wallpaper: Bing_20251203.jpg - 日出时的沙丘鹤, ?阿帕奇森林国家野生动物保护区, 新墨西哥州, 美国 (? Jack Dykinga/Minden Pictures)
+[2025-12-03 09:03:00] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251203.jpg
+[2025-12-03 09:03:02] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251203.jpg
+[2025-12-03 09:03:02] Script completed successfully
+[2025-12-04 08:47:06] Starting to download today's Bing wallpaper
+[2025-12-04 08:47:09] Successfully downloaded wallpaper: Bing_20251204.jpg - 马赛马拉国家保护区的猎豹, 纳罗克, 肯尼亚 (? Andy Rouse/naturepl.com)
+[2025-12-04 08:47:09] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251204.jpg
+[2025-12-04 08:47:10] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251204.jpg
+[2025-12-04 08:47:10] Script completed successfully
+[2025-12-04 16:30:28] Today's wallpaper already exists, setting directly: Bing_20251204.jpg
+[2025-12-04 16:30:28] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251204.jpg
+[2025-12-04 16:30:29] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251204.jpg
+[2025-12-04 16:30:29] Script completed successfully
+[2025-12-05 08:58:51] Starting to download today's Bing wallpaper
+[2025-12-05 08:58:53] Successfully downloaded wallpaper: Bing_20251205.jpg - 科潘的玛雅遗址，洪都拉斯 (? diegograndi/Getty Images)
+[2025-12-05 08:58:53] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251205.jpg
+[2025-12-05 08:58:54] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251205.jpg
+[2025-12-05 08:58:54] Script completed successfully
+[2025-12-06 09:06:07] Starting to download today's Bing wallpaper
+[2025-12-06 09:06:10] Successfully downloaded wallpaper: Bing_20251206.jpg - 大沼泽地国家公园的蜘蛛网，佛罗里达州，美国 (? Troy Harrison/Getty Images)
+[2025-12-06 09:06:10] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251206.jpg
+[2025-12-06 09:06:13] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251206.jpg
+[2025-12-06 09:06:13] Script completed successfully
+[2025-12-06 18:03:30] Today's wallpaper already exists, setting directly: Bing_20251206.jpg
+[2025-12-06 18:03:30] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251206.jpg
+[2025-12-06 18:03:32] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251206.jpg
+[2025-12-06 18:03:32] Script completed successfully
+[2025-12-07 08:46:36] Starting to download today's Bing wallpaper
+[2025-12-07 08:46:44] Successfully downloaded wallpaper: Bing_20251207.jpg - 雪中的故宫，中国北京 (? Ian.CuiYi/Getty Images)
+[2025-12-07 08:46:44] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251207.jpg
+[2025-12-07 08:46:45] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251207.jpg
+[2025-12-07 08:46:45] Script completed successfully
+[2025-12-07 16:28:35] Today's wallpaper already exists, setting directly: Bing_20251207.jpg
+[2025-12-07 16:28:35] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251207.jpg
+[2025-12-07 16:28:37] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251207.jpg
+[2025-12-07 16:28:37] Script completed successfully
+[2025-12-08 08:27:27] Starting to download today's Bing wallpaper
+[2025-12-08 08:27:29] Successfully downloaded wallpaper: Bing_20251208.jpg - 多马索的建筑上的圣诞彩灯，科莫湖，意大利 (? Roberto Moiola/Getty Images)
+[2025-12-08 08:27:29] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251208.jpg
+[2025-12-08 08:27:30] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251208.jpg
+[2025-12-08 08:27:30] Script completed successfully
+[2025-12-09 09:02:28] Starting to download today's Bing wallpaper
+[2025-12-09 09:02:30] Successfully downloaded wallpaper: Bing_20251209.jpg - 原驼，北角，瓦尔德斯半岛, 阿根廷 (? Sylvain Cordier/naturepl.com)
+[2025-12-09 09:02:30] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251209.jpg
+[2025-12-09 09:02:31] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251209.jpg
+[2025-12-09 09:02:31] Script completed successfully
+[2025-12-10 08:54:20] Starting to download today's Bing wallpaper
+[2025-12-10 08:54:22] Successfully downloaded wallpaper: Bing_20251210.jpg - 科尔多瓦清真寺大教堂的内部，安达卢西亚，西班牙 (? Elena Zolotova/Getty Images)
+[2025-12-10 08:54:22] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251210.jpg
+[2025-12-10 08:54:23] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251210.jpg
+[2025-12-10 08:54:23] Script completed successfully
+[2025-12-10 21:19:09] Today's wallpaper already exists, setting directly: Bing_20251210.jpg
+[2025-12-10 21:19:09] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251210.jpg
+[2025-12-10 21:19:09] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251210.jpg
+[2025-12-10 21:19:09] Script completed successfully
+[2025-12-11 09:04:39] Starting to download today's Bing wallpaper
+[2025-12-11 09:04:41] Successfully downloaded wallpaper: Bing_20251211.jpg - 从伦佐拉山口眺望珠穆朗玛峰日落时分的峰顶，尼泊尔 (? shoults/Alamy)
+[2025-12-11 09:04:41] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251211.jpg
+[2025-12-11 09:04:43] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251211.jpg
+[2025-12-11 09:04:43] Script completed successfully
+[2025-12-11 09:35:07] Today's wallpaper already exists, setting directly: Bing_20251211.jpg
+[2025-12-11 09:35:07] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251211.jpg
+[2025-12-11 09:35:09] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251211.jpg
+[2025-12-11 09:35:09] Script completed successfully
+[2025-12-12 08:36:05] Cleaning up 1 wallpapers older than 30 days
+[2025-12-12 08:36:05] Deleted old wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251111.jpg
+[2025-12-12 08:36:05] Starting to download today's Bing wallpaper
+[2025-12-12 08:36:07] Successfully downloaded wallpaper: Bing_20251212.jpg - 有斑点的一品红 (? DigiPub/Getty Images)
+[2025-12-12 08:36:07] Setting wallpaper: E:\TD\Pictures\BingWallpapers\Bing_20251212.jpg
+[2025-12-12 08:36:09] Wallpaper successfully set: E:\TD\Pictures\BingWallpapers\Bing_20251212.jpg
+[2025-12-12 08:36:09] Script completed successfully
